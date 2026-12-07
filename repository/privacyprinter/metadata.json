@@ -14,6 +14,38 @@
           "0x003f076664308ee8dab8d5a3418a3bd2d42f55b94c1cf818fe84cdb03e26e994"
         ]
       }
+    },
+    {
+      "tag": "printer_launcher_strk",
+      "addresses": {
+        "mainnet-alpha": [
+          "0x07fa0c3cc6ab6a653360b1d83667b41a8b5a6738a5a45f7ec524fb0d3bc553d8"
+        ]
+      }
+    },
+    {
+      "tag": "printer_launcher_pp",
+      "addresses": {
+        "mainnet-alpha": [
+          "0x0699104ab07e0a1272b1e0aa833c9717e6fe9262d689de56c28e5a349490af63"
+        ]
+      }
+    },
+    {
+      "tag": "printer_launcher_zec",
+      "addresses": {
+        "mainnet-alpha": [
+          "0x023cbd4a52a3e21ce4f2dad49e99f37ce5ceac41d1a33e9708e17ed949fae075"
+        ]
+      }
+    },
+    {
+      "tag": "printer_launcher_strkbtc",
+      "addresses": {
+        "mainnet-alpha": [
+          "0x0041f243cc01e5a322ca7bf3008c6f2214f49a7b5c556c0c55d8828f227550c7"
+        ]
+      }
     }
   ],
   "categories": [
