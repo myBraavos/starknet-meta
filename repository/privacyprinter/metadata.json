@@ -1,0 +1,22 @@
+{
+  "id": "privacyprinter",
+  "displayName": "Privacy Printer",
+  "description": "Starknet trading terminal and token launchpad. Swap tokens through Ekubo, bridge in with NEAR Intents, launch new tokens, and earn with referrals.",
+  "host": "privacyprinter.fun",
+  "contracts": [
+    {
+      "tag": "pp_token",
+      "implements": [
+        "erc20"
+      ],
+      "addresses": {
+        "mainnet-alpha": [
+          "0x003f076664308ee8dab8d5a3418a3bd2d42f55b94c1cf818fe84cdb03e26e994"
+        ]
+      }
+    }
+  ],
+  "categories": [
+    "defi"
+  ]
+}
