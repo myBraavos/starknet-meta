@@ -1,0 +1,68 @@
+{
+  "id": "starkpad",
+  "displayName": "STARKPad",
+  "host": "starkpad.fun",
+  "description": "Token launchpad and trading terminal on Starknet. Launch a token in one transaction on a bonding curve that graduates to an Ekubo pool with liquidity locked forever, swap at the best price across Starknet venues, and bridge in from other chains.",
+  "categories": ["defi"],
+  "contracts": [
+    {
+      "tag": "starkpad_token",
+      "implements": ["erc20"],
+      "addresses": {
+        "mainnet-alpha": [
+          "0x039db4cc1c98ebb3e7dbf74b9af26f551a114e8de10dadce764b070386acc779"
+        ]
+      }
+    },
+    {
+      "tag": "starkpad_curve_pad",
+      "addresses": {
+        "mainnet-alpha": [
+          "0x047736b80d5bc29516bb11bca8a473127510b960606597b2e04d15083ebacc89"
+        ]
+      }
+    },
+    {
+      "tag": "starkpad_router",
+      "addresses": {
+        "mainnet-alpha": [
+          "0x03481bc59444ed2402ea45d0f9d2f4fcaa00f5056a9d65ae923d5c10dacf35ee"
+        ]
+      }
+    },
+    {
+      "tag": "starkpad_fee_locker",
+      "addresses": {
+        "mainnet-alpha": [
+          "0x007e64319cf296e0a4946d63e9060de28412cd174612d0a2e4c44aa4da27fda8"
+        ]
+      }
+    },
+    {
+      "tag": "starkpad_locker",
+      "addresses": {
+        "mainnet-alpha": [
+          "0x06d99263cb61c10dc20f5038606e01d24c41dcb991c8d99bb7fd0d8565552f93",
+          "0x0190653f92a1aa8e5834b687775cfa9c0c15899f3be22396d98dff46983c989f"
+        ]
+      }
+    },
+    {
+      "tag": "starkpad_tax_pool",
+      "addresses": {
+        "mainnet-alpha": [
+          "0x0512b9e40f7399e369e01cecdf0ddb831d31f456cf5177148b0e37a18de63fe3",
+          "0x00d8456ececd1450b1c6dae82ece5adeb367ba3a04ced4bc13b650577f7e9eed"
+        ]
+      }
+    },
+    {
+      "tag": "starkpad_vault",
+      "addresses": {
+        "mainnet-alpha": [
+          "0x04273542df1269fb2bad1f8f4505253301547c42f860b03fa3d06ae6915a4e75"
+        ]
+      }
+    }
+  ]
+}
