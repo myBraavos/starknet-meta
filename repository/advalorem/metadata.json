@@ -1,0 +1,31 @@
+{
+  "id": "advalorem",
+  "displayName": "AdValorem",
+  "host": "starknet.advalorem.io",
+  "description": "AdValorem Starknet Validator (2.00% fee, 100% uptime) with STRK & BTC delegation pools, Trade, Perps, AgentNet, and Civic RWA Vault.",
+  "categories": [
+    "infra",
+    "defi"
+  ],
+  "contracts": [
+    {
+      "tag": "advalorem_strk_pool",
+      "addresses": {
+        "mainnet-alpha": [
+          "0x03db230b2fa1826e8cedfe02597faeffd9a3af763d2c3b894c38a4fb01480671"
+        ]
+      }
+    },
+    {
+      "tag": "advalorem_civic_vault",
+      "implements": [
+        "erc721"
+      ],
+      "addresses": {
+        "mainnet-alpha": [
+          "0x06aaa81537184221df25fa0a47a048e3d3c85adbea3346642179e7e8b7f12bb5"
+        ]
+      }
+    }
+  ]
+}
