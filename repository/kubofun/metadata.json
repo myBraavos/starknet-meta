@@ -1,0 +1,30 @@
+{
+  "id": "kubofun",
+  "displayName": "KuboFun",
+  "description": "A Starknet token launchpad and trading ecosystem for launching, discovering and trading tokens with direct Ekubo liquidity.",
+  "host": "kubofun.app",
+  "categories": [
+    "defi"
+  ],
+  "contracts": [
+    {
+      "tag": "kubo_factory",
+      "addresses": {
+        "mainnet-alpha": [
+          "0x07a88c82355665b3c104bcf2b7bd323789a66a629a188ec59c3d74c5e80b73dd"
+        ]
+      }
+    },
+    {
+      "tag": "kubo_token",
+      "implements": [
+        "erc20"
+      ],
+      "addresses": {
+        "mainnet-alpha": [
+          "0x2323bf6affe6b9b694a8a8be7fd8994683101347f18c6c619e43197d7a49ca4"
+        ]
+      }
+    }
+  ]
+}
